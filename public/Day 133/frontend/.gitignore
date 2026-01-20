@@ -1,0 +1,43 @@
+# ===============================
+# Node.js dependencies
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================
+# React build output
+# ===============================
+frontend/build/
+
+# ===============================
+# Environment variables
+# ===============================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ===============================
+# OS and editor files
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ===============================
+# Backend data (optional)
+# ===============================
+backend/data/inventory.json
+
+# ===============================
+# Testing / coverage
+# ===============================
+coverage/
+
+# ===============================
+# Misc
+# ===============================
+*.log
